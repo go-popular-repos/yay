@@ -11,7 +11,7 @@ require (
 	github.com/stretchr/testify v1.8.2
 	golang.org/x/sys v0.6.0
 	golang.org/x/term v0.6.0
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/h2non/gock.v1 v1.1.2
 )
 
@@ -38,4 +38,4 @@ require (
 	github.com/mitchellh/mapstructure v1.5.0 // indirect
 )
 
-go 1.19
+go 1.25.0
